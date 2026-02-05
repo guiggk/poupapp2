@@ -10,4 +10,4 @@ Nessa leading page, apliquei os ensinamentos do curso da plataforma alura, onde 
 
 - 2° Passo:
 
-  No terminal colocar o comando "npm run dev" para rodar o servidor.
+  No terminal colocar o comando "npm run dev" para rodar o servido.
